@@ -16,7 +16,7 @@ The repo starts with a made up example company, Sunrise Dog Walking. Once the fo
 - `history/learnings.md`: lessons from past sessions that change how we work.
 - `projects/`: one subfolder per project, each with a `brief.md`.
 - `website/`: the one page site (`index.html` and `styles.css`).
-- `apps/`: future apps, each in its own folder.
+- `apps/`: notes for each app (CRM demo, Content Engine). The code lives in each app's own GitHub repo.
 - `lessons/`: the teaching guide for students.
 - `.claude/agents/`: three subagents: researcher, writer, reviewer.
 - `.claude/skills/`: two skills: `/onboard` and `/close-out`.

@@ -19,6 +19,11 @@ You can also run `/close-out` and Claude will add entries for you.
 
 ---
 
+## 2026-11-14: Bring the two workshop apps into Founder OS
+
+- Decision: The CRM demo (Part 1) and the Content Engine (Part 2) each get a notes folder in [apps/](../apps/) and a brief in [projects/](../projects/). Their code stays in their own GitHub repos.
+- Why: One place to see every app the company has, how to run it, and what is left to do. Linking instead of copying keeps this repo small and keeps each app's history in its own repo.
+
 ## 2026-11-12: End every session with /close-out
 
 - Decision: Every work session ends with `/close-out`. It saves a session note, logs decisions, adds to [learnings.md](learnings.md), makes small improvements to the repo, and commits.

@@ -1,6 +1,13 @@
 # apps/
 
-This folder is empty for now. Future apps live here, each in its own folder.
+Apps for the company live here, each in its own folder.
+
+## Apps so far
+
+- [crm-demo/](crm-demo/README.md): Doctor AI CRM, a CRM with an AI assistant (Workshop Part 1)
+- [content-automation/](content-automation/README.md): Content Engine, turns a link into a social post (Workshop Part 2)
+
+Their code lives in their own GitHub repos. The folders here hold the notes: what each app does, how to run it, and what to watch out for.
 
 ## What goes here
 

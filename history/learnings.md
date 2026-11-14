@@ -16,10 +16,15 @@ Keep it short, about ten entries at most. When a learning becomes a rule in `CLA
 
 ---
 
-## 2026-11-12: Create the GitHub repo before asking Claude to push
+## 2026-11-14: Get an owned repo and a plain "yes" before pushing
 
-- What happened: A Claude Code cloud session could push to repos that already exist, but it was not allowed to create a new one, so the push waited on the founder.
-- Next time: Create an empty repo at github.com/new first (no README, no license), then give Claude the link.
+- What happened: The starter pointed at the teacher's repo, so the push was refused. Then the push to the founder's new repo was blocked until the founder wrote "Yes, push to ..." in plain words.
+- Next time: Create an empty repo at github.com/new first (no README, no license). When you send the link, also say "yes, push there", so Claude can push in one step.
+
+## 2026-11-14: Read voice to text with care
+
+- What happened: The founder speaks from a phone, and "repo" came through as "reports", which sent the first reply the wrong way.
+- Next time: If a word does not fit, guess the likely sound alike word, say the reading back in one line, and ask before acting on it.
 
 ## 2026-11-12: Check what a feature needs before teaching it
 

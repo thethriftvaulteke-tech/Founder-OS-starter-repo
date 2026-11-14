@@ -19,6 +19,11 @@ You can also run `/close-out` and Claude will add entries for you.
 
 ---
 
+## 2026-11-14: Keep this repo on the founder's own GitHub
+
+- Decision: The repo lives at https://github.com/thethriftvaulteke-tech/Founder-OS-starter-repo. All work is pushed to `main` there. The teacher's starter is kept as the `upstream` remote.
+- Why: The founder could not push to the teacher's repo, and the work needs a safe home that the founder owns.
+
 ## 2026-11-14: Bring the two workshop apps into Founder OS
 
 - Decision: The CRM demo (Part 1) and the Content Engine (Part 2) each get a notes folder in [apps/](../apps/) and a brief in [projects/](../projects/). Their code stays in their own GitHub repos.

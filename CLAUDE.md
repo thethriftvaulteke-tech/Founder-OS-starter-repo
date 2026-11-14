@@ -38,3 +38,4 @@ The repo starts with a made up example company, Sunrise Dog Walking. Once the fo
 8. Never use em dashes or en dashes. Use commas, periods, colons or parentheses.
 9. Before starting a project, read its `brief.md` in `projects/`.
 10. Before you commit anything students or customers will read, have the reviewer agent check it.
+11. The founder often works from a phone. Keep replies short, ask one question at a time, and push after each change so nothing is lost.

@@ -13,9 +13,10 @@ Copy this for each new decision and add it above the older entries:
 
 - Decision: what we chose
 - Why: the reason, in a sentence or two
+- Other options: what we turned down (optional)
 ```
 
-You can also run `/close-out` and Claude will add entries for you.
+You can also run `/log-decision` to save one right away, or `/close-out` and Claude will add entries for you.
 
 ---
 

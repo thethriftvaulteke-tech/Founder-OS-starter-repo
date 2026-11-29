@@ -23,7 +23,7 @@ It has six parts. Each one has one job.
 | Memory | [`history/`](history/README.md) | What happened, what you decided and why, and what you learned. |
 | Work | `projects/`, `website/`, `apps/` | The things you build, each using the context. |
 | Agents | `.claude/agents/` | Helpers with one job each: researcher, writer, reviewer. |
-| Skills | `.claude/skills/` | Commands you type: `/onboard` to start, `/close-out` to finish. |
+| Skills | `.claude/skills/` | Commands you type: `/onboard` to start, `/close-out` to finish, plus `/log-decision`, `/design` and `/clip`. |
 
 ### Where things live
 
@@ -42,12 +42,15 @@ founder-os-starter/
     sessions/        # one short note per work session
   projects/        # one subfolder per project, each with a brief.md
     website/         # the brief for the starter website
+    video-editor/    # the plan for an AI video editor (plus crm-demo/, content-automation/)
   website/         # a one page site in plain HTML and CSS
   apps/            # future apps live here, each in its own folder
   lessons/         # five short lessons, start here to learn
   .claude/         # extras for Claude Code
     agents/          # three helper agents: researcher, writer, reviewer
-    skills/          # two commands: /onboard and /close-out
+    skills/          # five commands: /onboard, /close-out, /log-decision, /design, /clip
+    hooks/           # check-dashes.sh, catches em and en dashes
+    settings.json    # safety settings, and runs the dash check
   LICENSE          # MIT license
   .gitignore       # files git should not track
 ```
@@ -99,6 +102,9 @@ Pick the tool that fits the job.
 | Check work before you share it | The reviewer agent | `Use the reviewer agent to check the website against company/` |
 | Change the website | A normal prompt | `Update website/index.html to match company/offerings.md` |
 | Do a big job with many agents | Ultracode | `ultracode: write three versions of the intro in website/index.html, have reviewers check each against company/, then use the best one` |
+| Save a decision now | `/log-decision` | `We decided to raise prices in March. /log-decision` |
+| Improve how a page looks | `/design` | Type `/design` and pick one of the three directions Claude offers |
+| Make short video clips | `/clip` | `/clip` then paste a transcript or a campaign brief |
 | End a session | `/close-out` | Type `/close-out` and read the summary |
 
 A note on ultracode: putting the word ultracode in a prompt tells Claude to split a big job across many agents at once. It uses many more tokens (the units of text Claude reads and writes, which count against your usage) than a normal prompt. It needs a paid Claude plan, and on the Pro plan you first turn on Dynamic workflows by typing `/config` in Claude Code. [Lesson 4](lessons/04-agents-and-ultracode.md) explains it.

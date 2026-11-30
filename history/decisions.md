@@ -20,6 +20,12 @@ You can also run `/log-decision` to save one right away, or `/close-out` and Cla
 
 ---
 
+## 2026-11-30: Adopt the upgrades from the shared guides
+
+- Decision: Add the `/clip`, `/design` and `/log-decision` skills, house rules 12 to 15, the safety settings and dash check hook, the video editor brief, and cheaper models for the researcher and reviewer agents.
+- Why: They keep the useful ideas from eight guides the founder shared. Claims that could not be checked, public repos and risky payout advice were left out.
+- Other options: restaurant analogies for explaining technical things. The founder said no.
+
 ## 2026-11-14: Keep this repo on the founder's own GitHub
 
 - Decision: The repo lives at https://github.com/thethriftvaulteke-tech/Founder-OS-starter-repo. All work is pushed to `main` there. The teacher's starter is kept as the `upstream` remote.

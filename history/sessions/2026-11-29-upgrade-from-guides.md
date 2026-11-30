@@ -21,6 +21,6 @@
 
 ## Next steps
 
-- [ ] Start here: the founder reviews the draft pull request and says which changes to keep
-- [ ] Log the founder's choices in `history/decisions.md`
-- [ ] Finish `/onboard` (still paused at question 1)
+- [x] The founder approved all nine changes on 2026-11-30 and said no to restaurant analogies. Logged in `history/decisions.md`.
+- [ ] Start here: finish `/onboard` (still paused at question 1)
+- [ ] Set up the video editor from [projects/video-editor/brief.md](../../projects/video-editor/brief.md) on a computer

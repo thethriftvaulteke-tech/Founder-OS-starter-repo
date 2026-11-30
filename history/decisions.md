@@ -13,11 +13,18 @@ Copy this for each new decision and add it above the older entries:
 
 - Decision: what we chose
 - Why: the reason, in a sentence or two
+- Other options: what we turned down (optional)
 ```
 
-You can also run `/close-out` and Claude will add entries for you.
+You can also run `/log-decision` to save one right away, or `/close-out` and Claude will add entries for you.
 
 ---
+
+## 2026-11-30: Adopt the upgrades from the shared guides
+
+- Decision: Add the `/clip`, `/design` and `/log-decision` skills, house rules 12 to 15, the safety settings and dash check hook, the video editor brief, and cheaper models for the researcher and reviewer agents.
+- Why: They keep the useful ideas from eight guides the founder shared. Claims that could not be checked, public repos and risky payout advice were left out.
+- Other options: restaurant analogies for explaining technical things. The founder said no.
 
 ## 2026-11-14: Keep this repo on the founder's own GitHub
 

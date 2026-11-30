@@ -19,7 +19,8 @@ The repo starts with a made up example company, Sunrise Dog Walking. Once the fo
 - `apps/`: notes for each app (CRM demo, Content Engine). The code lives in each app's own GitHub repo.
 - `lessons/`: the teaching guide for students.
 - `.claude/agents/`: three subagents: researcher, writer, reviewer.
-- `.claude/skills/`: two skills: `/onboard` and `/close-out`.
+- `.claude/skills/`: five skills: `/onboard`, `/close-out`, `/log-decision`, `/design` (page layout and look) and `/clip` (short video clips).
+- `.claude/settings.json`: safety settings. Asks before risky delete or force push commands, blocks reading `.env` files, and runs `.claude/hooks/check-dashes.sh` to catch dashes (house rule 8).
 
 ## Start of every session
 
@@ -34,8 +35,12 @@ The repo starts with a made up example company, Sunrise Dog Walking. Once the fo
 4. Keep files short and simple. Plain words. A beginner should understand a file in one read.
 5. The website is plain HTML and CSS with no build step. Do not add frameworks, packages or build tools.
 6. When a decision is made, add it to the top of `history/decisions.md` with the date, the decision and why.
-7. At the end of a work session, offer to run `/close-out`. It saves the session, records what was learned, and improves this repo.
+7. At the end of a work session, offer to run `/close-out`. It saves the session, records what was learned, and improves this repo. If the founder corrects the same thing twice, offer to save it as a rule right away.
 8. Never use em dashes or en dashes. Use commas, periods, colons or parentheses.
 9. Before starting a project, read its `brief.md` in `projects/`.
 10. Before you commit anything students or customers will read, have the reviewer agent check it.
 11. The founder often works from a phone. Keep replies short, ask one question at a time, and push after each change so nothing is lost.
+12. Check before you say done. Open the page, run the check, or read the file back. Say what you checked, and say plainly what you could not check.
+13. Commit before a risky change. Ask before you delete, move or overwrite anything that is not saved in git.
+14. Drafts, not sends. Do not post, email, publish, sign up or pay for anything on the founder's behalf. Prepare it, and the founder sends it.
+15. Keep GitHub repos private unless the founder decides to make one public. Never put passwords, API keys or private customer data in this repo.
